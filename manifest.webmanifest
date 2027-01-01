@@ -1,0 +1,77 @@
+{
+ "id": "./",
+ "name": "رحلة النور",
+ "short_name": "رحلة النور",
+ "description": "رحلة النور: نسختان في تطبيق واحد. للصغار: رحلة مصوّرة في الدين، وحفظ القرآن، وألعاب وتلوين. وللكبار: خطة حفظ ومراجعة، وختمة، ومتون، وأذكار، ودروس. بلا موسيقى ولا إعلانات.",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#f7bf8d",
+ "theme_color": "#f7bf8d",
+ "categories": [
+  "education",
+  "kids"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "shot-1.png",
+   "sizes": "1920x1080",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "نسختان في تطبيق واحد"
+  },
+  {
+   "src": "shot-2.png",
+   "sizes": "1920x1080",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "خريطة الصغار"
+  },
+  {
+   "src": "shot-3.png",
+   "sizes": "1920x1080",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "حفظ القرآن"
+  },
+  {
+   "src": "shot-4.png",
+   "sizes": "1920x1080",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "يوم الكبار"
+  },
+  {
+   "src": "shot-5.png",
+   "sizes": "1920x1080",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "الحفظ والمراجعة"
+  }
+ ]
+}
